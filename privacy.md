@@ -25,7 +25,7 @@
 </head>
 <body>
   <h1>Privacy Policy for Divvy</h1>
-  <p class="meta"><strong>Effective Date:</strong> December 2, 2026 &nbsp;|&nbsp; <strong>Developer Contact:</strong> <a href="mailto:orangepants@gmail.com">orangepants@gmail.com</a></p>
+  <p class="meta"><strong>Effective Date:</strong> December 2, 2026 &nbsp;|&nbsp; <strong>Developer Contact:</strong> <a href="mailto:tuongn@gmail.com">tuongn@gmail.com</a></p>
 
   <p>This Privacy Policy describes how <strong>Divvy</strong> ("we," "our," or "us") collects, uses, stores, and protects your information when you use the Divvy mobile application and related backend services (collectively, the "Service").</p>
 
@@ -63,7 +63,7 @@
   <p>All data transmitted between the Divvy mobile app and our servers is encrypted in transit using HTTPS/TLS. Authentication tokens are stored securely on your device. We retain your account and split records for as long as your account remains active so you can access your split history.</p>
 
   <h2>6. Account &amp; Data Deletion</h2>
-  <p>You may request deletion of your account and all associated receipt and split data at any time by emailing <a href="mailto:orangepants@gmail.com">orangepants@gmail.com</a> from your registered email address (or including your registered phone number). We will permanently delete your account data within 30 days of verifying your request.</p>
+  <p>You may request deletion of your account and all associated receipt and split data at any time by emailing <a href="mailto:tuongn@gmail.com">tuongn@gmail.com</a> from your registered email address (or including your registered phone number). We will permanently delete your account data within 30 days of verifying your request.</p>
 
   <h2>7. Children's Privacy</h2>
   <p>Divvy is not directed to children under the age of 13, and we do not knowingly collect personal information from children under 13.</p>
