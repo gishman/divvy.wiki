@@ -72,6 +72,6 @@
   <p>We may update this Privacy Policy from time to time as new features are added. Any updates will be posted on this page with an updated effective date.</p>
 
   <h2>9. Contact Us</h2>
-  <p>If you have any questions about this Privacy Policy or your data, contact us at <a href="mailto:orangepants@gmail.com">orangepants@gmail.com</a>.</p>
+  <p>If you have any questions about this Privacy Policy or your data, contact us at <a href="mailto:tuongn@gmail.com">tuongn@gmail.com</a>.</p>
 </body>
 </html>
